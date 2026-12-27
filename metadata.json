@@ -1,0 +1,6 @@
+{
+  "name": "QAARI Ally Institute",
+  "description": "QAARI Ally Institute for Qur'an Memorization and Islamic Studies — Unlock the Treasure of the Qur'an.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
